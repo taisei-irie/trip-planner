@@ -1,0 +1,47 @@
+{
+  "base": "福岡市",
+  "dates": {
+    "start": "2026-12-08",
+    "end": "2026-12-09"
+  },
+  "destinations": [
+    {
+      "name": "熊本県庁",
+      "department": "デジタル推進課",
+      "preferred_time": "午前",
+      "duration_min": 60
+    },
+    {
+      "name": "山鹿市役所",
+      "department": "総務課",
+      "preferred_time": null,
+      "duration_min": 60
+    },
+    {
+      "name": "阿蘇市役所",
+      "department": "企画課",
+      "preferred_time": null,
+      "duration_min": 60
+    }
+  ],
+  "transport": {
+    "car": true,
+    "train": true,
+    "flight": true,
+    "notes": "レンタカー可。雪道は慣れていない"
+  },
+  "lodging": {
+    "allowed": true,
+    "day_trip_only": false,
+    "max_nights": 1
+  },
+  "lunch_min": 60,
+  "detour_min": 10,
+  "detours": [
+    {
+      "name": "大観峰",
+      "note": "景色を見たい。10分程度なら可"
+    }
+  ],
+  "other": "2日目の15時までに帰福したい。"
+}
